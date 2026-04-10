@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Track Editor</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="toolbar">
+      <div class="brand">Track Editor</div>
+      <label class="field">
+        <span>Name</span>
+        <input id="track-name" type="text" value="My Track" maxlength="64" />
+      </label>
+      <div class="row">
+        <span class="label">Add piece</span>
+        <button type="button" data-add="straight">Straight</button>
+        <button type="button" data-add="curve45">Curve 45°</button>
+        <button type="button" data-add="curve90">Curve 90°</button>
+      </div>
+      <div class="row">
+        <button type="button" id="btn-delete">Delete selected</button>
+        <button type="button" id="btn-dup">Duplicate</button>
+      </div>
+      <div class="row">
+        <label class="inline"><input type="checkbox" id="snap-toggle" checked /> Snap grid (0.5m)</label>
+      </div>
+      <div class="row">
+        <button type="button" id="btn-export">Export JSON</button>
+        <button type="button" id="btn-import">Import JSON</button>
+        <input id="file-import" type="file" accept=".json,application/json" hidden />
+      </div>
+      <div class="hint">
+        Orbit: drag · Select: click piece · Move: gizmo (W/E/R) · Pi LAN:
+        <a href="http://192.168.0.48:8088/">192.168.0.48:8088</a>
+      </div>
+    </div>
+    <div id="gizmo-modes">
+      <button type="button" data-mode="translate" class="active" title="Move (W)">Move</button>
+      <button type="button" data-mode="rotate" title="Rotate (E)">Rotate</button>
+      <button type="button" data-mode="scale" title="Scale (R)">Scale</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "track-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Three.js track layout editor — export JSON for games; Pi static deploy",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:pi": "powershell -NoProfile -ExecutionPolicy Bypass -File ./deploy-track-editor.ps1"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

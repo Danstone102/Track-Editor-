@@ -1,0 +1,129 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #0f1218;
+  color: #e8eaef;
+}
+
+#toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(18, 22, 30, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-right: 0.25rem;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.field span {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+#track-name {
+  width: 10rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #1a1f2a;
+  color: inherit;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  opacity: 0.75;
+  margin-right: 0.25rem;
+}
+
+button {
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #252b38;
+  color: #e8eaef;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background: #2f3648;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  flex-basis: 100%;
+}
+
+.hint a {
+  color: #8ec5ff;
+}
+
+#gizmo-modes {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  background: rgba(18, 22, 30, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+#gizmo-modes button.active {
+  background: #3d4f7a;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+canvas {
+  display: block;
+}
